@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="首选机场推荐与分场景对比配图">
+  <rect width="1200" height="630" fill="#f0fdfa"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="110" y="110" width="144" height="36" rx="18" fill="#0f766e"/>
+  <text x="182" y="134" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">机场推荐</text>
+  <text x="110" y="210" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700">按使用场景筛选首选机场方案</text>
+  <text x="110" y="262" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22">对比线路架构、协议兼容、计费周期与核验更新时间</text>
+  <g>
+    <rect x="110" y="320" width="300" height="190" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="140" y="366" fill="#0f766e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">均衡稳定型</text>
+    <text x="140" y="408" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18">适合日常办公与主力连接</text>
+    <text x="140" y="458" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">重点看：晚高峰丢包与延迟</text>
+
+    <rect x="450" y="320" width="300" height="190" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="480" y="366" fill="#0369a1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">轻量预算型</text>
+    <text x="480" y="408" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18">适合低频查资料与备用</text>
+    <text x="480" y="458" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">重点看：按量/月付灵活度</text>
+
+    <rect x="790" y="320" width="300" height="190" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="820" y="366" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">多地区覆盖型</text>
+    <text x="820" y="408" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18">适合多端分流与跨区访问</text>
+    <text x="820" y="458" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">重点看：地区分布与解锁状态</text>
+  </g>
+</svg>

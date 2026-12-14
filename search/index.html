@@ -1,0 +1,180 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>站内搜索 — jichango.top</title>
+  <meta name="description" content="快速搜索 jichango.top 的机场推荐、线路知识、实测文章与客户端使用教程。" />
+  <link rel="canonical" href="https://jichango.top/search/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至正文内容</a>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="app-sidebar" aria-label="站点导航栏">
+      <div class="rail-head">
+        <a href="../index.html" class="rail-brand" aria-label="jichango.top 首页">
+          <img src="../images/site-logo.svg" alt="jichango.top 标识" width="34" height="34" />
+          <span>
+            <strong>jichango.top</strong>
+            <small>首选机场推荐与节点站</small>
+          </span>
+        </a>
+        <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭导航菜单">✕</button>
+      </div>
+
+      <div class="rail-search">
+        <form action="../search/index.html" method="get" role="search">
+          <label for="rail-q" class="sr-only">站内搜索</label>
+          <input id="rail-q" name="q" type="search" placeholder="搜索协议、教程、推荐…" required />
+          <button type="submit">搜</button>
+        </form>
+      </div>
+
+      <nav class="rail-nav" aria-label="主导航">
+        <div class="rail-group">
+          <div class="rail-group-label">核心导航</div>
+          <ul class="rail-list">
+            <li><a href="../index.html" class="rail-link"><span>首页概览</span><span class="rail-pill">主站</span></a></li>
+            <li><a href="../recommend/index.html" class="rail-link"><span>机场推荐</span><span class="rail-pill">16</span></a></li>
+            <li><a href="../ranking/index.html" class="rail-link"><span>机场排行</span><span class="rail-pill">榜单</span></a></li>
+            <li><a href="../reviews/index.html" class="rail-link"><span>机场测评</span><span class="rail-pill">16</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">学习与专题</div>
+          <ul class="rail-list">
+            <li><a href="../knowledge/index.html" class="rail-link"><span>知识库</span><span class="rail-pill">2</span></a></li>
+            <li><a href="../guides/index.html" class="rail-link"><span>使用教程</span><span class="rail-pill">82</span></a></li>
+            <li><a href="../blog/index.html" class="rail-link"><span>博客文章</span><span class="rail-pill">102</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">索引与站点</div>
+          <ul class="rail-list">
+            <li><a href="../tags/index.html" class="rail-link"><span>标签索引</span></a></li>
+            <li><a href="../search/index.html" class="rail-link is-active"><span>站内搜索</span></a></li>
+            <li><a href="../about/index.html" class="rail-link"><span>关于我们</span></a></li>
+            <li><a href="../contact/index.html" class="rail-link"><span>联系我们</span></a></li>
+            <li><a href="../privacy/index.html" class="rail-link"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="rail-status"><span class="rail-dot" aria-hidden="true"></span>持续核验维护中</div>
+        <div>最近同步：2026-12-14</div>
+      </div>
+    </aside>
+
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <div class="app-main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar" aria-label="打开导航菜单">☰</button>
+          <nav class="breadcrumbs" aria-label="当前位置">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="../index.html">首页</a></li>
+          <li class="breadcrumb-item"><span aria-current="page">站内搜索</span></li>
+            </ol>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <a href="../tags/index.html" class="topbar-btn">标签筛选</a>
+          <a href="../recommend/index.html" class="topbar-btn topbar-btn--primary">查看推荐清单</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="workspace">
+<header class="page-banner">
+        <span class="badge badge--accent">纯本地轻量索引</span>
+        <h1>站内搜索</h1>
+        <p>输入关键词（如「首选机场推荐」「IEPL」「VLESS」「订阅」「晚高峰」），本地 file:// 打开与线上访问均可直接检索。</p>
+      </header>
+
+      <form id="site-search-form" class="search-bar-lg" role="search">
+        <label for="site-search-input" class="sr-only">输入搜索关键词</label>
+        <input id="site-search-input" name="q" type="search" placeholder="请输入关键词搜索全站内容…" autocomplete="off" />
+        <button type="submit" class="btn btn--primary">搜索</button>
+      </form>
+
+      <p id="search-status" class="panel-sub" style="margin-bottom: 1.25rem;">输入关键词开始检索，或直接浏览 <a href="../tags/index.html">全站标签索引</a>。</p>
+      <div id="search-results" class="feed-list" aria-live="polite"></div>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="workspace-footer-inner">
+          <div>© 2026 jichango.top · 专注机场节点整理与首选机场推荐参考</div>
+          <div class="footer-inline-links">
+            <a href="../about/index.html">关于我们</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../sitemap.xml">站点地图</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+<script src="../js/search-data.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById('site-search-form');
+      var input = document.getElementById('site-search-input');
+      var statusEl = document.getElementById('search-status');
+      var resultsEl = document.getElementById('search-results');
+      var data = window.JICHANGO_ARTICLES || [];
+
+      function esc(str) {
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function runSearch(rawQuery) {
+        var query = rawQuery.trim();
+        if (!query) {
+          statusEl.textContent = '请输入关键词搜索全站内容。';
+          resultsEl.innerHTML = '';
+          return;
+        }
+        var terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+        var matches = data.filter(function (item) {
+          var haystack = [item.title, item.description, item.section, item.category].concat(item.tags || []).join(' ').toLowerCase();
+          return terms.every(function (t) { return haystack.indexOf(t) !== -1; });
+        });
+        statusEl.textContent = '关键词「' + query + '」共找到 ' + matches.length + ' 条结果。';
+        if (matches.length === 0) {
+          resultsEl.innerHTML = '<div class="panel"><p style="margin:0;">未找到直接匹配的文章，建议缩短关键词或通过上方栏目导航浏览。</p></div>';
+          return;
+        }
+        resultsEl.innerHTML = matches.map(function (item) {
+          return '<article class="feed-row"><div class="feed-inner">' +
+            '<div class="feed-meta"><a href="../' + esc(item.sectionRelUrl) + '" class="badge badge--accent">' + esc(item.section) + '</a><span>·</span><span>' + esc(item.category) + '</span><span>·</span><span>更新于 ' + esc(item.updatedAt) + '</span></div>' +
+            '<h3 class="feed-title"><a href="../' + esc(item.relUrl) + '">' + esc(item.title) + '</a></h3>' +
+            '<p class="feed-desc">' + esc(item.description) + '</p>' +
+            '<div class="feed-foot"><a href="../' + esc(item.relUrl) + '" class="read-link">阅读全文 →</a></div>' +
+            '</div></article>';
+        }).join('');
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        runSearch(input.value);
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initialQ = params.get('q') || '';
+      if (initialQ) {
+        input.value = initialQ;
+        runSearch(initialQ);
+      }
+    })();
+  </script>
+</body>
+</html>

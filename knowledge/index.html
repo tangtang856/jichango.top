@@ -1,0 +1,178 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>机场节点知识库：专线、协议与选型原理解析 — jichango.top</title>
+  <meta name="description" content="系统解释机场节点、IEPL/IPLC 专线、直连中转、Shadowsocks、VLESS、Trojan、Hysteria2 等常见术语与工作原理，零基础也能快速读懂。" />
+  <link rel="canonical" href="https://jichango.top/knowledge/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:site_name" content="jichango.top" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="机场节点知识库：专线、协议与选型原理解析 — jichango.top" />
+  <meta property="og:url" content="https://jichango.top/knowledge/" />
+  <meta property="og:image" content="https://jichango.top/images/section-knowledge-protocols.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichango.top/" },
+      { "@type": "ListItem", "position": 2, "name": "知识库", "item": "https://jichango.top/knowledge/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至正文内容</a>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="app-sidebar" aria-label="站点导航栏">
+      <div class="rail-head">
+        <a href="../index.html" class="rail-brand" aria-label="jichango.top 首页">
+          <img src="../images/site-logo.svg" alt="jichango.top 标识" width="34" height="34" />
+          <span>
+            <strong>jichango.top</strong>
+            <small>首选机场推荐与节点站</small>
+          </span>
+        </a>
+        <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭导航菜单">✕</button>
+      </div>
+
+      <div class="rail-search">
+        <form action="../search/index.html" method="get" role="search">
+          <label for="rail-q" class="sr-only">站内搜索</label>
+          <input id="rail-q" name="q" type="search" placeholder="搜索协议、教程、推荐…" required />
+          <button type="submit">搜</button>
+        </form>
+      </div>
+
+      <nav class="rail-nav" aria-label="主导航">
+        <div class="rail-group">
+          <div class="rail-group-label">核心导航</div>
+          <ul class="rail-list">
+            <li><a href="../index.html" class="rail-link"><span>首页概览</span><span class="rail-pill">主站</span></a></li>
+            <li><a href="../recommend/index.html" class="rail-link"><span>机场推荐</span><span class="rail-pill">16</span></a></li>
+            <li><a href="../ranking/index.html" class="rail-link"><span>机场排行</span><span class="rail-pill">榜单</span></a></li>
+            <li><a href="../reviews/index.html" class="rail-link"><span>机场测评</span><span class="rail-pill">16</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">学习与专题</div>
+          <ul class="rail-list">
+            <li><a href="../knowledge/index.html" class="rail-link is-active"><span>知识库</span><span class="rail-pill">2</span></a></li>
+            <li><a href="../guides/index.html" class="rail-link"><span>使用教程</span><span class="rail-pill">82</span></a></li>
+            <li><a href="../blog/index.html" class="rail-link"><span>博客文章</span><span class="rail-pill">102</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">索引与站点</div>
+          <ul class="rail-list">
+            <li><a href="../tags/index.html" class="rail-link"><span>标签索引</span></a></li>
+            <li><a href="../search/index.html" class="rail-link"><span>站内搜索</span></a></li>
+            <li><a href="../about/index.html" class="rail-link"><span>关于我们</span></a></li>
+            <li><a href="../contact/index.html" class="rail-link"><span>联系我们</span></a></li>
+            <li><a href="../privacy/index.html" class="rail-link"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="rail-status"><span class="rail-dot" aria-hidden="true"></span>持续核验维护中</div>
+        <div>最近同步：2026-12-14</div>
+      </div>
+    </aside>
+
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <div class="app-main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar" aria-label="打开导航菜单">☰</button>
+          <nav class="breadcrumbs" aria-label="当前位置">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="../index.html">首页</a></li>
+          <li class="breadcrumb-item"><span aria-current="page">知识库</span></li>
+            </ol>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <a href="../tags/index.html" class="topbar-btn">标签筛选</a>
+          <a href="../recommend/index.html" class="topbar-btn topbar-btn--primary">查看推荐清单</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="workspace">
+<header class="page-banner">
+        <span class="badge badge--accent">基础科普</span>
+        <h1>机场节点基础概念与协议知识库</h1>
+        <p>在挑选机场推荐方案前，了解基础线路类型、传输协议与计费规则能有效避开宣传误区。本栏目用通俗结构拆解核心概念。</p>
+      </header>
+
+      <div class="panel-stack">
+        <div>
+          <div class="panel-head">
+            <h2>知识库条目（共 2 篇）</h2>
+            <a href="../guides/index.html" class="read-link">前往客户端使用教程 →</a>
+          </div>
+          <div class="feed-list">
+            <article class="feed-row">
+              
+              <div class="feed-inner">
+                <div class="feed-meta"><span class="badge badge--accent">知识库</span><span>·</span><span>线路基础</span><span>·</span><time datetime="2026-12-09">更新于 2026-12-09</time></div>
+                <h3 class="feed-title"><a href="iepl-relay-direct-explained.html">IEPL 专线、公网中转与直连节点有什么区别？一文看懂机场线路架构</a></h3>
+                <p class="feed-desc">用通俗易懂的方式拆解直连、公网中转与 IEPL/IPLC 专线在稳定性、延迟与成本上的差异。</p>
+                <div class="feed-foot">
+                  <ul class="tag-list">
+                    <li><a href="../tags/index.html#IEPL专线" class="tag-chip">#IEPL专线</a></li>
+                    <li><a href="../tags/index.html#公网中转" class="tag-chip">#公网中转</a></li>
+                  </ul>
+                  <a href="iepl-relay-direct-explained.html" class="read-link">阅读全文 →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="feed-row">
+              
+              <div class="feed-inner">
+                <div class="feed-meta"><span class="badge badge--accent">知识库</span><span>·</span><span>协议科普</span><span>·</span><time datetime="2026-12-08">更新于 2026-12-08</time></div>
+                <h3 class="feed-title"><a href="proxy-protocols-comparison.html">主流代理协议对比：Shadowsocks、VLESS、Trojan 与 Hysteria2 怎么选</a></h3>
+                <p class="feed-desc">对比四种常见传输协议的客户端兼容性、弱网性能特点与日常使用建议。</p>
+                <div class="feed-foot">
+                  <ul class="tag-list">
+                    <li><a href="../tags/index.html#VLESS" class="tag-chip">#VLESS</a></li>
+                    <li><a href="../tags/index.html#Hysteria2" class="tag-chip">#Hysteria2</a></li>
+                  </ul>
+                  <a href="proxy-protocols-comparison.html" class="read-link">阅读全文 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        
+      </div>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="workspace-footer-inner">
+          <div>© 2026 jichango.top · 专注机场节点整理与首选机场推荐参考</div>
+          <div class="footer-inline-links">
+            <a href="../about/index.html">关于我们</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../sitemap.xml">站点地图</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+
+</body>
+</html>

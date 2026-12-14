@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场节点协议与线路原理知识库配图">
+  <rect width="1200" height="630" fill="#f1f5f9"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="110" y="110" width="144" height="36" rx="18" fill="#0f766e"/>
+  <text x="182" y="134" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">知识库</text>
+  <text x="110" y="210" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700">看懂线路类型、协议差异与计费规则</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="110" y="280" width="220" height="190" rx="12" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+    <text x="220" y="340" text-anchor="middle" fill="#0f766e" font-size="22" font-weight="700">Shadowsocks</text>
+    <text x="220" y="385" text-anchor="middle" fill="#475569" font-size="16">生态广泛 · 轻量高效</text>
+    <text x="220" y="420" text-anchor="middle" fill="#64748b" font-size="14">常搭配专线中转</text>
+
+    <rect x="360" y="280" width="220" height="190" rx="12" fill="#f0f9ff" stroke="#bae6fd" stroke-width="2"/>
+    <text x="470" y="340" text-anchor="middle" fill="#0369a1" font-size="22" font-weight="700">VLESS</text>
+    <text x="470" y="385" text-anchor="middle" fill="#475569" font-size="16">现代协议 · 拓展性强</text>
+    <text x="470" y="420" text-anchor="middle" fill="#64748b" font-size="14">支持多种传输层组合</text>
+
+    <rect x="610" y="280" width="220" height="190" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="720" y="340" text-anchor="middle" fill="#1e293b" font-size="22" font-weight="700">Trojan</text>
+    <text x="720" y="385" text-anchor="middle" fill="#475569" font-size="16">TLS 特征自然</text>
+    <text x="720" y="420" text-anchor="middle" fill="#64748b" font-size="14">主流客户端普遍兼容</text>
+
+    <rect x="860" y="280" width="220" height="190" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="2"/>
+    <text x="970" y="340" text-anchor="middle" fill="#92400e" font-size="22" font-weight="700">Hysteria2</text>
+    <text x="970" y="385" text-anchor="middle" fill="#475569" font-size="16">基于 QUIC 拥塞控制</text>
+    <text x="970" y="420" text-anchor="middle" fill="#64748b" font-size="14">弱网与直连优化明显</text>
+  </g>
+</svg>

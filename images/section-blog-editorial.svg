@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场节点专题博客与维护观察配图">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="110" y="110" width="144" height="36" rx="18" fill="#334155"/>
+  <text x="182" y="134" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">博客文章</text>
+  <text x="110" y="210" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700">机场选型避坑与长期使用观察</text>
+  <text x="110" y="265" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22">用清晰框架记录套餐对比思路、预算分配与常见认知误区</text>
+  <rect x="110" y="325" width="980" height="175" rx="14" fill="#f1f5f9"/>
+  <rect x="145" y="362" width="260" height="18" rx="9" fill="#0f766e"/>
+  <rect x="145" y="402" width="760" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="145" y="434" width="640" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="145" y="466" width="480" height="14" rx="7" fill="#cbd5e1"/>
+</svg>

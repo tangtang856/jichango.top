@@ -1,0 +1,685 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>首选机场推荐与机场节点评测指南 — jichango.top</title>
+  <meta name="description" content="jichango.top 专注机场节点信息整理与首选机场推荐，提供机场排行、实测体验、协议知识库、客户端使用教程与常见问题解答，帮助读者理性比较与选择合适方案。" />
+  <link rel="canonical" href="https://jichango.top/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:site_name" content="jichango.top" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="首选机场推荐与机场节点评测指南 — jichango.top" />
+  <meta property="og:description" content="jichango.top 专注机场节点信息整理与首选机场推荐，提供分场景对照、排行评估、协议科普与客户端使用教程。" />
+  <meta property="og:url" content="https://jichango.top/" />
+  <meta property="og:image" content="https://jichango.top/images/og-jichango-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "jichango.top",
+    "alternateName": "机场推荐与节点观察",
+    "url": "https://jichango.top/",
+    "inLanguage": "zh-CN",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://jichango.top/search/index.html?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至正文内容</a>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="app-sidebar" aria-label="站点导航栏">
+      <div class="rail-head">
+        <a href="index.html" class="rail-brand" aria-label="jichango.top 首页">
+          <img src="images/site-logo.svg" alt="jichango.top 标识" width="34" height="34" />
+          <span>
+            <strong>jichango.top</strong>
+            <small>首选机场推荐与节点站</small>
+          </span>
+        </a>
+        <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭导航菜单">✕</button>
+      </div>
+
+      <div class="rail-search">
+        <form action="search/index.html" method="get" role="search">
+          <label for="rail-q" class="sr-only">站内搜索</label>
+          <input id="rail-q" name="q" type="search" placeholder="搜索协议、教程、推荐…" required />
+          <button type="submit">搜</button>
+        </form>
+      </div>
+
+      <nav class="rail-nav" aria-label="主导航">
+        <div class="rail-group">
+          <div class="rail-group-label">核心导航</div>
+          <ul class="rail-list">
+            <li><a href="index.html" class="rail-link is-active" aria-current="page"><span>首页概览</span><span class="rail-pill">主站</span></a></li>
+            <li><a href="recommend/index.html" class="rail-link"><span>机场推荐</span><span class="rail-pill">16</span></a></li>
+            <li><a href="ranking/index.html" class="rail-link"><span>机场排行</span><span class="rail-pill">榜单</span></a></li>
+            <li><a href="reviews/index.html" class="rail-link"><span>机场测评</span><span class="rail-pill">16</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">学习与专题</div>
+          <ul class="rail-list">
+            <li><a href="knowledge/index.html" class="rail-link"><span>知识库</span><span class="rail-pill">2</span></a></li>
+            <li><a href="guides/index.html" class="rail-link"><span>使用教程</span><span class="rail-pill">82</span></a></li>
+            <li><a href="blog/index.html" class="rail-link"><span>博客文章</span><span class="rail-pill">102</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">索引与站点</div>
+          <ul class="rail-list">
+            <li><a href="tags/index.html" class="rail-link"><span>标签索引</span></a></li>
+            <li><a href="search/index.html" class="rail-link"><span>站内搜索</span></a></li>
+            <li><a href="about/index.html" class="rail-link"><span>关于我们</span></a></li>
+            <li><a href="contact/index.html" class="rail-link"><span>联系我们</span></a></li>
+            <li><a href="privacy/index.html" class="rail-link"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="rail-status"><span class="rail-dot" aria-hidden="true"></span>持续核验维护中</div>
+        <div>最近同步：2026-12-14</div>
+      </div>
+    </aside>
+
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <div class="app-main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar" aria-label="打开导航菜单">☰</button>
+          <nav class="breadcrumbs" aria-label="当前位置">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><span aria-current="page">首页概览</span></li>
+            </ol>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <a href="tags/index.html" class="topbar-btn">标签筛选</a>
+          <a href="recommend/index.html" class="topbar-btn topbar-btn--primary">查看推荐清单</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="workspace">
+        <!-- Bento Hero -->
+        <section class="bento-hero" aria-label="站点概览">
+          <div class="bento-feature">
+            <div>
+              <span class="bento-kicker">jichango.top · 机场节点信息台</span>
+              <h1>首选机场推荐与节点理性选型面板</h1>
+              <p>面向普通读者的机场节点知识站。摒弃夸大宣传，用公开权重、分场景对比、协议科普与客户端实操教程，帮你快速理清线路差异并建立稳定的主力+备用网络方案。</p>
+              <div class="btn-row">
+                <a href="recommend/index.html" class="btn btn--light">浏览首选机场推荐 →</a>
+                <a href="ranking/index.html" class="btn btn--ghost-dark">查看排行评估标准</a>
+              </div>
+            </div>
+            <div class="kpi-strip">
+              <div class="kpi-item"><strong>6 大栏目</strong><span>推荐 / 排行 / 测评 / 科普</span></div>
+              <div class="kpi-item"><strong>5 项权重</strong><span>晚高峰稳定占 35%</span></div>
+              <div class="kpi-item"><strong>16 家品牌</strong><span>含起步价与月流量对照</span></div>
+            </div>
+          </div>
+
+          <div class="bento-side">
+            <article class="bento-mini">
+              <div>
+                <span class="badge badge--accent">新手速通</span>
+                <h2>3 分钟完成客户端订阅导入</h2>
+                <p>从安装客户端、导入订阅链接到开启「规则分流模式」，按四步指南一次配好。</p>
+              </div>
+              <a href="guides/client-subscription-setup.html" class="read-link">查看实操教程 →</a>
+            </article>
+
+            <article class="bento-mini">
+              <div>
+                <span class="badge">基础必读</span>
+                <h2>IEPL 专线、中转与直连有什么区别？</h2>
+                <p>一张表看懂不同线路的晚高峰表现、延迟波动与价格差异，选型不再盲目踩坑。</p>
+              </div>
+              <a href="knowledge/iepl-relay-direct-explained.html" class="read-link">阅读线路科普 →</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Interactive Scenario Filter + Leaderboard Panel -->
+        <section class="panel" aria-labelledby="board-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="board-heading">首选机场推荐分场景对照</h2>
+              <p class="panel-sub">点击下方场景标签即可即时筛选对应方案类型，所有条目均保留信息来源与核验日期。</p>
+            </div>
+            <div class="filter-tabs" data-filter-group="home-provider-rows" role="group" aria-label="按使用场景筛选">
+              <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">全部场景</button>
+              <button type="button" class="filter-tab" data-filter="office" aria-pressed="false">跨境办公</button>
+              <button type="button" class="filter-tab" data-filter="budget" aria-pressed="false">轻量备用</button>
+              <button type="button" class="filter-tab" data-filter="media" aria-pressed="false">多地区访问</button>
+            </div>
+          </div>
+
+          <div class="table-wrap" role="region" aria-label="分场景方案参考表" tabindex="0">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">排序 / 评分</th>
+                  <th scope="col">方案类型</th>
+                  <th scope="col">线路架构与协议</th>
+                  <th scope="col">参考价格口径</th>
+                  <th scope="col">状态与核验</th>
+                </tr>
+              </thead>
+              <tbody id="home-provider-rows">
+                <tr data-scenario="budget media">
+                  <td>
+                    <span class="rank-num">#01</span>
+                    <div class="cell-sub">9.8 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 98%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/breezenet.html" style="color:inherit;">微风网络 Breezenet</a></strong>
+                    <div class="cell-sub">高性价比专线 · VLESS / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IEPL / IPLC 专线</div>
+                    <div class="cell-sub">折算：¥0.04 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥8 / 月起</strong></div>
+                    <div class="cell-sub">月流量：200 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/breezenet.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="media office">
+                  <td>
+                    <span class="rank-num">#02</span>
+                    <div class="cell-sub">9.7 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 97%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/twilight-network.html" style="color:inherit;">暮光网络</a></strong>
+                    <div class="cell-sub">VLESS 专线节点 · VLESS / Shadowsocks</div>
+                  </td>
+                  <td>
+                    <div>专线节点（VLESS）</div>
+                    <div class="cell-sub">折算：¥0.167 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥20 / 月起</strong></div>
+                    <div class="cell-sub">月流量：120 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/twilight-network.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="budget media">
+                  <td>
+                    <span class="rank-num">#03</span>
+                    <div class="cell-sub">9.6 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 96%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/flycat-cloud.html" style="color:inherit;">飞猫云</a></strong>
+                    <div class="cell-sub">入门高性价比 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IEPL/IPLC + 优质中转</div>
+                    <div class="cell-sub">折算：¥0.047 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥7 / 月起</strong></div>
+                    <div class="cell-sub">月流量：150 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/flycat-cloud.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office media">
+                  <td>
+                    <span class="rank-num">#04</span>
+                    <div class="cell-sub">9.6 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 96%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/dalaoyun.html" style="color:inherit;">大佬云</a></strong>
+                    <div class="cell-sub">骨干中转 / 专线 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>优质骨干中转 / 专线</div>
+                    <div class="cell-sub">折算：¥0.10 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥18 / 月起</strong></div>
+                    <div class="cell-sub">月流量：180 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://a01vipaff.dalaoyunaff.com/#/?code=4hCcAB8H" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/dalaoyun.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office budget">
+                  <td>
+                    <span class="rank-num">#05</span>
+                    <div class="cell-sub">9.5 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 95%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/wuyou.html" style="color:inherit;">无忧</a></strong>
+                    <div class="cell-sub">20元内 IPLC 专线 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IPLC 专线</div>
+                    <div class="cell-sub">折算：¥0.19 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥19 / 月起</strong></div>
+                    <div class="cell-sub">月流量：100 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/wuyou.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office media">
+                  <td>
+                    <span class="rank-num">#06</span>
+                    <div class="cell-sub">9.5 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 95%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/civet.html" style="color:inherit;">灵猫</a></strong>
+                    <div class="cell-sub">白领办公 IPLC · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IPLC 专线</div>
+                    <div class="cell-sub">折算：¥0.167 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥25 / 月起</strong></div>
+                    <div class="cell-sub">月流量：150 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/civet.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office">
+                  <td>
+                    <span class="rank-num">#07</span>
+                    <div class="cell-sub">9.4 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 94%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/flashleap.html" style="color:inherit;">闪跃 FlashLeap</a></strong>
+                    <div class="cell-sub">低延迟 IPLC 纯专线 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IPLC 纯专线</div>
+                    <div class="cell-sub">折算：¥0.16 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥24 / 月起</strong></div>
+                    <div class="cell-sub">月流量：150 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/flashleap.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="budget">
+                  <td>
+                    <span class="rank-num">#08</span>
+                    <div class="cell-sub">9.4 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 94%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/firefly.html" style="color:inherit;">萤火虫（Firefly）</a></strong>
+                    <div class="cell-sub">轻量低预算优选 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>优质优化线路</div>
+                    <div class="cell-sub">折算：¥0.133 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥8 / 月起</strong></div>
+                    <div class="cell-sub">月流量：60 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/firefly.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office">
+                  <td>
+                    <span class="rank-num">#09</span>
+                    <div class="cell-sub">9.3 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 93%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/kuajie.html" style="color:inherit;">跨界</a></strong>
+                    <div class="cell-sub">跨境全专线架构 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>全专线架构</div>
+                    <div class="cell-sub">折算：¥0.167 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥20 / 月起</strong></div>
+                    <div class="cell-sub">月流量：120 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/kuajie.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office">
+                  <td>
+                    <span class="rank-num">#10</span>
+                    <div class="cell-sub">9.3 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 93%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/invisible.html" style="color:inherit;">隐形人</a></strong>
+                    <div class="cell-sub">IEPL 纯专线旗舰 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>IEPL 纯专线</div>
+                    <div class="cell-sub">折算：¥0.167 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥24 / 月起</strong></div>
+                    <div class="cell-sub">月流量：144 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/invisible.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="budget">
+                  <td>
+                    <span class="rank-num">#11</span>
+                    <div class="cell-sub">9.2 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 92%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/flyv.html" style="color:inherit;">飞V</a></strong>
+                    <div class="cell-sub">¥4.9 超低门槛 / 不限时包 · Trojan / Shadowsocks</div>
+                  </td>
+                  <td>
+                    <div>优化线路（支持不限时包）</div>
+                    <div class="cell-sub">折算：¥0.049 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥4.9 / 月起</strong></div>
+                    <div class="cell-sub">月流量：100 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/flyv.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="media">
+                  <td>
+                    <span class="rank-num">#12</span>
+                    <div class="cell-sub">9.2 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 92%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/laddercloud.html" style="color:inherit;">梯子云 LadderCloud</a></strong>
+                    <div class="cell-sub">大流量优化专线 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>优化中转 / 专线</div>
+                    <div class="cell-sub">折算：¥0.20 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥25 / 月起</strong></div>
+                    <div class="cell-sub">月流量：125 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/laddercloud.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="media office">
+                  <td>
+                    <span class="rank-num">#13</span>
+                    <div class="cell-sub">9.2 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 92%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/wavenet.html" style="color:inherit;">浪网 WaveNet</a></strong>
+                    <div class="cell-sub">自研客户端优化 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>自研客户端优化线路</div>
+                    <div class="cell-sub">折算：¥0.20 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥30 / 月起</strong></div>
+                    <div class="cell-sub">月流量：150 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/wavenet.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="office media">
+                  <td>
+                    <span class="rank-num">#14</span>
+                    <div class="cell-sub">9.1 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 91%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/lingdong-cloud.html" style="color:inherit;">灵动云</a></strong>
+                    <div class="cell-sub">省心均衡节点 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>优化节点</div>
+                    <div class="cell-sub">折算：¥0.20 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥20 / 月起</strong></div>
+                    <div class="cell-sub">月流量：100 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/lingdong-cloud.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="media">
+                  <td>
+                    <span class="rank-num">#15</span>
+                    <div class="cell-sub">9.1 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 91%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/global-cloud.html" style="color:inherit;">全球云</a></strong>
+                    <div class="cell-sub">中转优化多区覆盖 · Shadowsocks / Trojan</div>
+                  </td>
+                  <td>
+                    <div>中转优化</div>
+                    <div class="cell-sub">折算：¥0.167 / GB</div>
+                  </td>
+                  <td>
+                    <div><strong>¥20 / 月起</strong></div>
+                    <div class="cell-sub">月流量：120 GB / 月</div>
+                  </td>
+                  <td>
+                    <a href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">前往官网 →</a>
+                    <a href="reviews/global-cloud.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+                <tr data-scenario="media budget">
+                  <td>
+                    <span class="rank-num">#16</span>
+                    <div class="cell-sub">9.1 / 10</div>
+                    <div class="score-bar-wrap" aria-hidden="true"><div class="score-bar-fill" style="width: 91%;"></div></div>
+                  </td>
+                  <td>
+                    <strong><a href="reviews/ttyjsq-review.html" style="color:inherit;">跳跳鱼加速器</a></strong> <span class="badge badge--accent">本站永久6折</span>
+                    <div class="cell-sub">不限流量 · 本站永久6折 · 专属客户端 / 优化加速通道</div>
+                  </td>
+                  <td>
+                    <div>不限流量上限（单设备专属）</div>
+                    <div class="cell-sub">折算：无限流量 · 永久6折</div>
+                  </td>
+                  <td>
+                    <div><strong>本站永久 6 折（新购/续费同享）</strong></div>
+                    <div class="cell-sub">月流量：不限制流量上限</div>
+                  </td>
+                  <td>
+                    <a href="https://www.ttyjsq.com/?code=XCPE7CZT" class="topbar-btn topbar-btn--primary" target="_blank" rel="noopener noreferrer nofollow">领 6 折直达 →</a>
+                    <a href="reviews/ttyjsq-review.html" class="read-link" style="margin-left:0.45rem;">评测</a>
+                    <div class="cell-sub">核验：2026-12-14</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 6-Section Directory Matrix -->
+        <section class="panel" aria-labelledby="dir-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="dir-heading">全站栏目索引</h2>
+              <p class="panel-sub">按目标直达对应专题，清晰划分选型对比、基础科普与日常排障。</p>
+            </div>
+          </div>
+          <div class="directory-grid">
+            <a href="recommend/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>机场推荐</strong><span class="badge badge--accent">核心选型</span></div>
+              <p>分场景整理首选机场推荐参考方案、计费规则核对与避坑思路。</p>
+            </a>
+            <a href="ranking/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>机场排行</strong><span class="badge">定期复核</span></div>
+              <p>公开 5 项评估权重（晚高峰稳定占 35%）与阶段性综合评分榜单。</p>
+            </a>
+            <a href="reviews/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>机场测评</strong><span class="badge">实测记录</span></div>
+              <p>统一模板呈现测试环境、晚高峰表现、优缺点边界与核验日期。</p>
+            </a>
+            <a href="knowledge/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>知识库</strong><span class="badge">基础科普</span></div>
+              <p>通俗解析 IEPL/IPLC 专线、公网中转及 Shadowsocks、VLESS、Hysteria2 协议。</p>
+            </a>
+            <a href="guides/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>使用教程</strong><span class="badge">实操步骤</span></div>
+              <p>Windows / macOS / 移动端订阅导入、规则分流与常见断连排查清单。</p>
+            </a>
+            <a href="blog/index.html" class="dir-tile">
+              <div class="dir-tile-top"><strong>博客文章</strong><span class="badge">专题整理</span></div>
+              <p>深度拆解低价无限流量误区、预算规划与订阅日常维护清单。</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- Recent Updates Editorial Feed -->
+        <section class="panel" aria-labelledby="feed-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="feed-heading">近期更新与精选文章</h2>
+              <p class="panel-sub">按最后核验与修订日期倒序排列。</p>
+            </div>
+            <a href="blog/index.html" class="read-link">浏览全部专题 →</a>
+          </div>
+
+          <div class="feed-list">
+            <article class="feed-row">
+              <div class="feed-meta"><span class="badge badge--accent">博客文章</span><span>选型观察</span><span>·</span><time datetime="2026-12-12">2026-12-12</time></div>
+              <h3 class="feed-title"><a href="blog/why-ultra-cheap-unlimited-plans-disappoint.html">为什么低价无限流量套餐往往不适合作为主力机场推荐方案？</a></h3>
+              <p class="feed-desc">从带宽采购成本、晚高峰超售机制与合理预算分配三个角度，拆解低价大流量宣传背后的现实约束。</p>
+              <div class="feed-foot">
+                <ul class="tag-list"><li><a href="tags/index.html#首选机场推荐" class="tag-chip">#首选机场推荐</a></li><li><a href="tags/index.html#避坑指南" class="tag-chip">#避坑指南</a></li></ul>
+                <a href="blog/why-ultra-cheap-unlimited-plans-disappoint.html" class="read-link">阅读全文 →</a>
+              </div>
+            </article>
+
+            <article class="feed-row">
+              <div class="feed-meta"><span class="badge badge--accent">使用教程</span><span>故障排查</span><span>·</span><time datetime="2026-12-11">2026-12-11</time></div>
+              <h3 class="feed-title"><a href="guides/connection-troubleshooting-checklist.html">机场节点常见连接故障排查清单：订阅更新失败、超时与断流怎么处理</a></h3>
+              <p class="feed-desc">按系统时间、订阅刷新、代理冲突与节点切换四步排查，快速解决常见连接异常。</p>
+              <div class="feed-foot">
+                <ul class="tag-list"><li><a href="tags/index.html#故障排查" class="tag-chip">#故障排查</a></li><li><a href="tags/index.html#使用教程" class="tag-chip">#使用教程</a></li></ul>
+                <a href="guides/connection-troubleshooting-checklist.html" class="read-link">阅读全文 →</a>
+              </div>
+            </article>
+
+            <article class="feed-row">
+              <div class="feed-meta"><span class="badge badge--accent">机场推荐</span><span>选型指南</span><span>·</span><time datetime="2026-12-10">2026-12-10</time></div>
+              <h3 class="feed-title"><a href="recommend/how-to-choose-first-choice-airport.html">首选机场推荐怎么选：按预算、线路与使用场景整理的 5 步判断框架</a></h3>
+              <p class="feed-desc">围绕使用场景、线路类型、计费规则、晚高峰体验与备用策略建立理性判断标准。</p>
+              <div class="feed-foot">
+                <ul class="tag-list"><li><a href="tags/index.html#首选机场推荐" class="tag-chip">#首选机场推荐</a></li><li><a href="tags/index.html#线路选型" class="tag-chip">#线路选型</a></li></ul>
+                <a href="recommend/how-to-choose-first-choice-airport.html" class="read-link">阅读全文 →</a>
+              </div>
+            </article>
+
+            <article class="feed-row">
+              <div class="feed-meta"><span class="badge badge--accent">知识库</span><span>协议科普</span><span>·</span><time datetime="2026-12-08">2026-12-08</time></div>
+              <h3 class="feed-title"><a href="knowledge/proxy-protocols-comparison.html">主流代理协议对比：Shadowsocks、VLESS、Trojan 与 Hysteria2 怎么选</a></h3>
+              <p class="feed-desc">对比四种常见传输协议的客户端兼容性、弱网吞吐特点与日常使用建议。</p>
+              <div class="feed-foot">
+                <ul class="tag-list"><li><a href="tags/index.html#VLESS" class="tag-chip">#VLESS</a></li><li><a href="tags/index.html#Hysteria2" class="tag-chip">#Hysteria2</a></li></ul>
+                <a href="knowledge/proxy-protocols-comparison.html" class="read-link">阅读全文 →</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="workspace-footer-inner">
+          <div>© 2026 jichango.top · 专注机场节点整理与首选机场推荐参考</div>
+          <div class="footer-inline-links">
+            <a href="about/index.html">关于我们</a>
+            <a href="contact/index.html">联系我们</a>
+            <a href="privacy/index.html">隐私说明</a>
+            <a href="sitemap.xml">站点地图</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
+
+

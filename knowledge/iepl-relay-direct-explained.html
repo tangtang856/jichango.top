@@ -1,0 +1,244 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IEPL 专线、公网中转与直连节点区别解析 — 知识库 | jichango.top</title>
+  <meta name="description" content="用通俗易懂的方式拆解机场节点常见的三种传输架构：直连、公网中转与 IEPL/IPLC 专线，对比它们在晚高峰稳定性、延迟与成本上的核心差异。" />
+  <link rel="canonical" href="https://jichango.top/knowledge/iepl-relay-direct-explained.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "IEPL 专线、公网中转与直连节点有什么区别？一文看懂机场线路架构",
+    "datePublished": "2026-11-15",
+    "dateModified": "2026-12-09",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至正文内容</a>
+
+  <div class="app-shell">
+    <aside id="app-sidebar" class="app-sidebar" aria-label="站点导航栏">
+      <div class="rail-head">
+        <a href="../index.html" class="rail-brand" aria-label="jichango.top 首页">
+          <img src="../images/site-logo.svg" alt="jichango.top 标识" width="34" height="34" />
+          <span>
+            <strong>jichango.top</strong>
+            <small>首选机场推荐与节点站</small>
+          </span>
+        </a>
+        <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭导航菜单">✕</button>
+      </div>
+
+      <div class="rail-search">
+        <form action="../search/index.html" method="get" role="search">
+          <label for="rail-q" class="sr-only">站内搜索</label>
+          <input id="rail-q" name="q" type="search" placeholder="搜索协议、教程、推荐…" required />
+          <button type="submit">搜</button>
+        </form>
+      </div>
+
+      <nav class="rail-nav" aria-label="主导航">
+        <div class="rail-group">
+          <div class="rail-group-label">核心导航</div>
+          <ul class="rail-list">
+            <li><a href="../index.html" class="rail-link"><span>首页概览</span><span class="rail-pill">主站</span></a></li>
+            <li><a href="../recommend/index.html" class="rail-link"><span>机场推荐</span><span class="rail-pill">16</span></a></li>
+            <li><a href="../ranking/index.html" class="rail-link"><span>机场排行</span><span class="rail-pill">榜单</span></a></li>
+            <li><a href="../reviews/index.html" class="rail-link"><span>机场测评</span><span class="rail-pill">16</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">学习与专题</div>
+          <ul class="rail-list">
+            <li><a href="../knowledge/index.html" class="rail-link is-active"><span>知识库</span><span class="rail-pill">2</span></a></li>
+            <li><a href="../guides/index.html" class="rail-link"><span>使用教程</span><span class="rail-pill">82</span></a></li>
+            <li><a href="../blog/index.html" class="rail-link"><span>博客文章</span><span class="rail-pill">102</span></a></li>
+          </ul>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-group-label">索引与站点</div>
+          <ul class="rail-list">
+            <li><a href="../tags/index.html" class="rail-link"><span>标签索引</span></a></li>
+            <li><a href="../search/index.html" class="rail-link"><span>站内搜索</span></a></li>
+            <li><a href="../about/index.html" class="rail-link"><span>关于我们</span></a></li>
+            <li><a href="../contact/index.html" class="rail-link"><span>联系我们</span></a></li>
+            <li><a href="../privacy/index.html" class="rail-link"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="rail-status"><span class="rail-dot" aria-hidden="true"></span>持续核验维护中</div>
+        <div>最近同步：2026-12-14</div>
+      </div>
+    </aside>
+
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <div class="app-main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar" aria-label="打开导航菜单">☰</button>
+          <nav class="breadcrumbs" aria-label="当前位置">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="../index.html">首页</a></li>
+          <li class="breadcrumb-item"><a href="index.html">知识库</a></li>
+          <li class="breadcrumb-item"><span aria-current="page">IEPL 专线、公网中转与直连节点区别</span></li>
+            </ol>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <a href="../tags/index.html" class="topbar-btn">标签筛选</a>
+          <a href="../recommend/index.html" class="topbar-btn topbar-btn--primary">查看推荐清单</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="workspace">
+<div class="article-grid">
+        <article class="article-body-card">
+          <header class="article-header">
+            <div class="article-kicker"><a href="index.html" class="badge badge--accent">知识库</a><span class="badge">线路基础</span></div>
+            <h1 class="article-title">IEPL 专线、公网中转与直连节点有什么区别？一文看懂机场线路架构</h1>
+            <p class="article-lead">用通俗易懂的方式拆解机场节点常见的三种传输架构：直连、公网中转与 IEPL/IPLC 专线，对比它们在晚高峰稳定性、延迟与成本上的核心差异。</p>
+            <dl class="meta-bar">
+              <div><dt>作者</dt><dd>jichango.top 编辑部</dd></div>
+              <div><dt>发布日期</dt><dd><time datetime="2026-11-15">2026-11-15</time></dd></div>
+              <div><dt>最后更新</dt><dd><time datetime="2026-12-09">2026-12-09</time></dd></div>
+            </dl>
+          </header>
+
+          <figure class="article-cover">
+            <img src="../images/section-knowledge-protocols.svg" alt="直连、公网中转与 IEPL 专线传输路径对比图" width="1200" height="630" loading="eager" />
+          </figure>
+
+          <section class="callout">
+            <h2>本文核心要点</h2>
+            <ul>
+              <li>直连节点由本地直接连接海外服务器，成本最低，但晚高峰最容易受国际出口拥塞影响。</li>
+              <li>公网中转先连入国内入口机房再转发至海外，能缓解部分跨网问题，属于均衡型方案。</li>
+              <li>IEPL/IPLC 专线走企业级点对点跨境链路，晚高峰抖动与丢包率通常更低，成本也更高。</li>
+            </ul>
+          </section>
+
+          <div class="prose">
+            <h2 id="compare">一、三种线路架构的核心区别</h2>
+            <table>
+              <thead>
+                <tr><th>架构类型</th><th>传输路径概览</th><th>晚高峰表现</th><th>常见适用人群</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>精选直连</td><td>本地设备 → 国际公网出口 → 海外节点</td><td>易受晚高峰拥塞影响</td><td>轻量备用、低预算用户</td></tr>
+                <tr><td>公网中转</td><td>本地设备 → 国内中转机房 → 海外节点</td><td>较直连明显改善，仍有波动</td><td>注重性价比的日常用户</td></tr>
+                <tr><td>IEPL / IPLC 专线</td><td>本地设备 → 国内入口 → 跨境专线 → 海外节点</td><td>延迟与丢包相对最平稳</td><td>跨境办公、高稳定性需求</td></tr>
+              </tbody>
+            </table>
+
+            <h2 id="direct">二、直连与公网中转</h2>
+            <p>直连节点成本低，搭配 Hysteria2 等拥塞控制协议在非高峰时段体验不错；公网中转通过国内多线 BGP 入口缓解跨网绕路问题，是中低价位服务的主力方案。</p>
+
+            <h2 id="iepl">三、IEPL / IPLC 专线</h2>
+            <p>IEPL 与 IPLC 是运营商提供的企业级点对点跨境传输通道，不经过拥堵的普通民用国际出口，晚高峰延迟抖动更小，但专线带宽成本显著高于普通线路。</p>
+
+            <h2 id="next">四、延伸阅读</h2>
+            <ul>
+              <li><a href="proxy-protocols-comparison.html">主流代理协议对比：Shadowsocks、VLESS、Trojan 与 Hysteria2</a></li>
+              <li><a href="../recommend/how-to-choose-first-choice-airport.html">首选机场推荐怎么选：5 步判断框架</a></li>
+            </ul>
+          </div>
+
+          <footer class="article-footer">
+            <div class="article-tags-row">
+              <span class="tags-label">相关标签：</span>
+              <ul class="tag-list">
+                <li><a href="../tags/index.html#IEPL专线" class="tag-chip">#IEPL专线</a></li>
+                <li><a href="../tags/index.html#公网中转" class="tag-chip">#公网中转</a></li>
+                <li><a href="../tags/index.html#直连节点" class="tag-chip">#直连节点</a></li>
+              </ul>
+            </div>
+          </footer>
+        <!-- INTERNAL_NAV_START -->
+            <nav class="article-pager" aria-label="上下篇文章切换">
+              <a href="proxy-protocols-comparison.html" class="pager-card">
+                <span class="pager-dir">← 上一篇</span>
+                <span class="pager-title">主流代理协议对比：Shadowsocks、VLESS、Trojan 与 Hysteria2 怎么选</span>
+              </a>
+              <a href="proxy-protocols-comparison.html" class="pager-card pager-card--next">
+                <span class="pager-dir">下一篇 →</span>
+                <span class="pager-title">主流代理协议对比：Shadowsocks、VLESS、Trojan 与 Hysteria2 怎么选</span>
+              </a>
+            </nav>
+
+            <section class="related-box" aria-label="延伸阅读与站内推荐">
+              <h2>延伸阅读与相关推荐</h2>
+              <div class="related-links-grid">
+                <a href="../reviews/breezenet.html" class="related-mini"><small>热门品牌评测</small>微风网络 Breezenet 深度评测：套餐价格、流量口径与节点测速参考</a>
+                <a href="../guides/client-subscription-setup.html" class="related-mini"><small>新手教程</small>多平台客户端订阅导入与分流规则入门教程（Windows / macOS / 移动端）</a>
+                <a href="../recommend/index.html" class="related-mini"><small>推荐汇总</small>16 款首选机场推荐价格与流量对照表</a>
+              </div>
+            </section>
+            <!-- INTERNAL_NAV_END -->
+          </article>
+
+        <aside class="toc-sticky" aria-label="侧边栏导航">
+          <section class="toc-box">
+            <h2 >本文目录</h2>
+            <ul class="toc-list">
+              <li class="toc-item"><a href="#compare">一、三种架构核心区别</a></li>
+              <li class="toc-item"><a href="#direct">二、直连与公网中转</a></li>
+              <li class="toc-item"><a href="#iepl">三、IEPL / IPLC 专线</a></li>
+              <li class="toc-item"><a href="#next">四、延伸阅读</a></li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="workspace-footer-inner">
+          <div>© 2026 jichango.top · 专注机场节点整理与首选机场推荐参考</div>
+          <div class="footer-inline-links">
+            <a href="../about/index.html">关于我们</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../sitemap.xml">站点地图</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+</article>
+
+        <aside class="site-sidebar" aria-label="侧边栏导航">
+          <section class="sidebar-card sidebar-toc">
+            <h2 class="sidebar-title">本文目录</h2>
+            <ul class="toc-list">
+              <li class="toc-item"><a href="#compare">一、三种架构核心区别</a></li>
+              <li class="toc-item"><a href="#direct">二、直连与公网中转</a></li>
+              <li class="toc-item"><a href="#iepl">三、IEPL / IPLC 专线</a></li>
+              <li class="toc-item"><a href="#next">四、延伸阅读</a></li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="padding-top: 0;">
+      <p>© 2026 jichango.top. 保留所有权利。</p>
+      <p><a href="../index.html">首页</a> · <a href="../about/index.html">关于我们</a> · <a href="../contact/index.html">联系我们</a> · <a href="../privacy/index.html">隐私说明</a></p>
+    </div>
+  </footer>
+</body>
+</html>

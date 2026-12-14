@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="多地区机场节点路由与线路架构示意图">
+  <rect width="800" height="520" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="28" width="744" height="464" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <g stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6" fill="none">
+    <path d="M165 260 C260 260, 280 140, 385 140"/>
+    <path d="M165 260 L385 260"/>
+    <path d="M165 260 C260 260, 280 380, 385 380"/>
+  </g>
+  <g stroke="#0f766e" stroke-width="2.5" fill="none">
+    <path d="M475 140 L615 140"/>
+    <path d="M475 260 L615 260"/>
+    <path d="M475 380 L615 380"/>
+  </g>
+  <!-- Client -->
+  <rect x="58" y="210" width="110" height="100" rx="12" fill="#0f172a"/>
+  <text x="113" y="255" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">本地终端</text>
+  <text x="113" y="280" text-anchor="middle" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">多平台客户端</text>
+  <!-- Middle Layer -->
+  <rect x="345" y="102" width="136" height="76" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="413" y="136" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">IEPL / 专线</text>
+  <text x="413" y="158" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">低波动 · 高稳定</text>
+  <rect x="345" y="222" width="136" height="76" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+  <text x="413" y="256" text-anchor="middle" fill="#0369a1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">多线中转</text>
+  <text x="413" y="278" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">均衡性价比</text>
+  <rect x="345" y="342" width="136" height="76" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="413" y="376" text-anchor="middle" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">精选直连</text>
+  <text x="413" y="398" text-anchor="middle" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">轻量备用选择</text>
+  <!-- Regions -->
+  <rect x="615" y="108" width="124" height="64" rx="10" fill="#0f766e"/>
+  <text x="677" y="146" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="600">亚太节点群</text>
+  <rect x="615" y="228" width="124" height="64" rx="10" fill="#1e293b"/>
+  <text x="677" y="266" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="600">北美节点群</text>
+  <rect x="615" y="348" width="124" height="64" rx="10" fill="#334155"/>
+  <text x="677" y="386" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="600">欧洲节点群</text>
+  <text x="400" y="68" text-anchor="middle" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">机场节点传输路径与选型维度概览</text>
+  <text x="400" y="468" text-anchor="middle" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13">jichango.top · 结合场景、协议与晚高峰表现理性比对</text>
+</svg>

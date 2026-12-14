@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="jichango.top 首选机场推荐与节点知识站封面">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <g opacity="0.18" stroke="#99f6e4" stroke-width="1.5" fill="none">
+    <circle cx="930" cy="315" r="110"/>
+    <circle cx="930" cy="315" r="185"/>
+    <circle cx="930" cy="315" r="255"/>
+    <path d="M740 240L930 315L1080 210M930 315L1045 450M790 430L930 315"/>
+  </g>
+  <g fill="#5eead4">
+    <circle cx="930" cy="315" r="12"/>
+    <circle cx="740" cy="240" r="7"/>
+    <circle cx="1080" cy="210" r="7"/>
+    <circle cx="1045" cy="450" r="7"/>
+    <circle cx="790" cy="430" r="7"/>
+  </g>
+  <rect x="84" y="96" width="210" height="38" rx="19" fill="#134e4a" stroke="#5eead4" stroke-opacity="0.5"/>
+  <text x="189" y="121" text-anchor="middle" fill="#99f6e4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600">jichango.top</text>
+  <text x="84" y="235" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="56" font-weight="700">首选机场推荐</text>
+  <text x="84" y="305" fill="#ccfbf1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="500">节点评测 · 方案比较 · 协议科普 · 使用教程</text>
+  <text x="84" y="395" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24">结构化整理线路架构、核验日期与客户端实操步骤</text>
+  <text x="84" y="535" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20">https://jichango.top</text>
+</svg>
